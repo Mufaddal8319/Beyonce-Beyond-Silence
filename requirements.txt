@@ -1,0 +1,9 @@
+mediapipe
+opencv-python
+numpy
+pandas
+scikit-learn
+joblib
+pillow
+pywin32; sys_platform == "win32"   # optional: text-to-speech on Windows
+pyinstaller                         # optional: only to build the .exe
